@@ -41,7 +41,7 @@ npm run build
 ---
 
 ## 📂 Project Structure
-
+```
 src/
  ├─ components/
  │   ├─ UserList.tsx   # Fetches and filters users
@@ -52,8 +52,9 @@ src/
  │   └─ UsIt.css       # Styles for user list and cards
  ├─ App.tsx            # Root component
  └─ main.tsx           # Entry point
+```
 
-### 🔍 Explanation
+### 📚 Explanation
 - **UserList.tsx** → fetches users from API and filters them
 - **UserIt.tsx** → renders a single user card
 - **us.ts** → defines the `User` type
