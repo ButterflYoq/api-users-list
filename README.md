@@ -75,8 +75,9 @@ export type User = {
   phone?: string;
   website?: string;
 };
-
+```
 ### UserList
+```tsx
 import { useEffect, useState } from "react";
 import type { User } from "../typass/us";
 import UserIt from "./UserIt";
@@ -122,4 +123,4 @@ export default function UserList() {
       </ul>
     </div>
   );
-}
+}```
