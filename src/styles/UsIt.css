@@ -1,0 +1,108 @@
+.user-list {
+  max-width: 720px;
+  margin: 24px auto;
+  padding: 16px;
+}
+
+/* Поле поиска */
+.search-input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+.search-input:focus {
+  border-color: #007bff; /* подсветка при фокусе */
+  outline: none;
+}
+
+/* Список */
+.user-list-ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.user-item {
+  padding: 12px 14px;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  background: #fafafa;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.user-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Основная часть */
+.user-main {
+  display: flex;
+  flex-wrap: wrap; /* чтобы на маленьких экранах переносилось */
+  gap: 12px;
+  align-items: baseline;
+}
+
+.user-name {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.user-email {
+  color: #666;
+  font-size: 0.95rem;
+}
+
+/* Доп. инфо */
+.user-meta {
+  margin-top: 4px;
+  color: #888;
+  font-size: 0.9rem;
+}
+
+/* 📱 Адаптивность */
+@media (max-width: 480px) {
+  .user-item {
+    padding: 10px;
+  }
+
+  .user-main {
+    flex-direction: column; /* имя и email в столбик */
+    align-items: flex-start;
+  }
+
+  .user-name {
+    font-size: 1.1rem;
+  }
+
+  .user-email {
+    font-size: 0.9rem;
+  }
+
+  .user-meta {
+    font-size: 0.8rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .user-list {
+    max-width: 960px; /* расширяем список на больших экранах */
+  }
+
+  .user-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .user-meta {
+    margin-top: 0;
+    font-size: 1rem;
+  }
+}
